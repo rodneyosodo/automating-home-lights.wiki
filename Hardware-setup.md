@@ -79,7 +79,7 @@ while True:
 
 ![](https://i.imgur.com/ExQyuu5.jpg)
 
-```python=
+```python
 import network
 import config
 from machine import Pin
