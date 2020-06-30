@@ -5,6 +5,6 @@
 
 **GETTING STARTED**
 
-* [MICROPYTHON](https://github.com/0x6f736f646f/automating-home-lights/wiki/Micropython-setup)
 * [HARDWARE](https://github.com/0x6f736f646f/automating-home-lights/wiki/Hardware-setup)
+* [MICROPYTHON](https://github.com/0x6f736f646f/automating-home-lights/wiki/Micropython-setup)
 * [DIALOGFLOW](https://github.com/0x6f736f646f/automating-home-lights/wiki/Dialogflow-setup)
